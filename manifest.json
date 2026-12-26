@@ -1,0 +1,42 @@
+{
+  "name": "웹툰파일 - 웹툰 리뷰·결말포함 몰아보기 한 편씩",
+  "short_name": "웹툰파일",
+  "description": "전편 몰아보기·결말포함 총정리·사이다 복수 몰아보기·명작 리뷰·액션 판타지·로맨스 드라마 스릴러·원작 애니까지, 웹툰 영상을 한 화면에 하나씩. 원본 영상은 유튜브에서 그대로 재생됩니다.",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080d1f",
+  "theme_color": "#080d1f",
+  "categories": [
+    "entertainment",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
